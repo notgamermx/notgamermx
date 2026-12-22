@@ -66,7 +66,7 @@ CURRENTLY : Shipping OmniDev, InvariantGate & Rustymeter
 ### `04 // シグナル` · Signal
 
 <!-- DAILY-QUOTE:START -->
-> *"Make it work, make it right, make it fast."*
+> *"Optimism is an occupational hazard of programming; feedback is the treatment."*
 > — **Kent Beck**
 <!-- DAILY-QUOTE:END -->
 
