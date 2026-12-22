@@ -1,23 +1,83 @@
-# 💫 About Me:
-🎓Education<br>-Pursuing a B.Tech in Computer Science at Govt. Model Engineering College, Kochi (2025–2029).<br>-Actively engaged in coursework and projects.<br>-Core Focus: Strong emphasis on Creative Technology and Rapid Prototyping.<br>🛠️ Technical Expertise<br>-A robust skill set covering full-stack development, modern frameworks, and advanced deployment strategies.<br>-Programming Languages: Skilled in Python, Java, PHP, HTML, and CSS.<br>-Development Frameworks: Proficient with modern frameworks (e.g., Next.js) and highly experienced in both Web and Game Development using Unity and Unreal Engine. 🌐🎮<br>-DevOps & Cloud: Expertise in Repo Management (GitHub) and modern Deployment Workflows (Vercel). Experienced in Cloud Integration with Firebase.<br>-Core Competencies: Strong foundation in System Design, Branding, and professional Portfolio Development.<br>💪 Professional Strengths<br>-Combining technical prowess with effective communication and adaptability.<br>-Adaptability & Communication: Adept at translating complex technical solutions for diverse audiences, from academic peers to broader community groups. 🎤<br>-Creative Problem-Solving: Blends analytical problem-solving with creative communication, ensuring projects are both technically sound and highly engaging. ✨<br>-Resilience & Collaboration: Demonstrates high resilience and adaptability, thriving effectively in both collaborative team settings and independent work environments. 🚀
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:141321,60:fe428e,100:a9fef7&height=210&section=header&text=DEEKSHITH&fontSize=64&fontColor=ffffff&fontAlign=30&fontAlignY=45&desc=%E3%83%87%E3%82%A3%E3%83%BC%E3%82%AD%E3%82%B7%E3%83%83%E3%83%88%20%2F%2F%20%40notgamermx&descSize=20&descAlign=30&descAlignY=68&animation=fadeIn" alt="DEEKSHITH // @notgamermx" />
+</div>
 
+<div align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=1000&color=FE428E&center=true&vCenter=true&width=680&height=40&lines=01+%2F%2F+AI+DevTools+%7C+Rust+Desktop+Apps+%7C+3D+Web;02+%2F%2F+B.Tech+CS+%40+MEC+Kochi+(2025-2029);03+%2F%2F+Not+just+playing+games+-+building+worlds." alt="Typing SVG" /></a>
+</div>
 
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=plastic&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=plastic&logo=three.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white)  ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=plastic&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=plastic&logo=nVIDIA&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=plastic&logo=unrealengine&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=plastic&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=notgamermx&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=notgamermx&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=notgamermx&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=notgamermx&theme=dracula&no-frame=true&no-bg=true&margin-w=4)
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><a href="https://x.com/notgamermx"><img src="https://img.shields.io/badge/X-@notgamermx-141321?style=for-the-badge&logo=x&logoColor=fe428e" alt="X" /></a></td>
+    <td align="center"><a href="https://invariantgate.notgamermx.workers.dev"><img src="https://img.shields.io/badge/LIVE-InvariantGate-141321?style=for-the-badge&logo=cloudflareworkers&logoColor=a9fef7" alt="InvariantGate" /></a></td>
+    <td align="center"><a href="https://github.com/notgamermx?tab=repositories"><img src="https://img.shields.io/badge/REPOS-25%20PUBLIC-141321?style=for-the-badge&logo=github&logoColor=f8d847" alt="Repositories" /></a></td>
+    <td align="center"><img src="https://komarev.com/ghpvc/?username=notgamermx&label=VISITORS&color=fe428e&style=for-the-badge" alt="Visitors" /></td>
+  </tr>
+</table>
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=notgamermx&icon=9&color=12)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/Message If Ur Sending 😶) 
+### `01 // プロフィール` · Profile
 
+```yaml
+NAME      : Deekshith (@notgamermx)
+LOCATION  : Kochi, India
+EDUCATION : B.Tech CS @ Govt. Model Engineering College ('29)
+FOCUS     : AI Developer Tools · Native Rust Desktop · Creative 3D Tech
+ENGINES   : Three.js · Unity · Unreal Engine
+CURRENTLY : Shipping OmniDev, InvariantGate & Rustymeter
+```
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+### `02 // 技術スタック` · Tech Stack
+
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=rust,py,ts,js,cpp,cs,java,kotlin,nextjs,nodejs,fastapi,tauri,tailwind,threejs,unity,unreal,cloudflare,vercel,firebase,gcp,git,figma&perline=11&theme=dark" alt="Tech Stack" />
+  </a>
+</div>
+
+---
+
+### `03 // ステータス` · Telemetry
+
+<div align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=notgamermx&theme=radical" alt="Profile Summary" />
+</div>
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img height="170" src="https://streak-stats.demolab.com?user=notgamermx&theme=radical&hide_border=true" alt="GitHub Streak" /></td>
+    <td align="center"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=notgamermx&layout=compact&theme=radical&hide_border=true" alt="Top Languages" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=notgamermx&theme=radical&utcOffset=5.5" alt="Productive Time (IST)" /></td>
+    <td align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=notgamermx&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" /></td>
+  </tr>
+</table>
+</div>
+
+---
+
+### `04 // シグナル` · Signal
+
+<!-- DAILY-QUOTE:START -->
+> *"Make it work, make it right, make it fast."*
+> — **Kent Beck**
+<!-- DAILY-QUOTE:END -->
+
+<br />
+
+> [!TIP]
+> **Building something in AI devtools, Rust, or 3D web?**
+> Reach out on X → **[@notgamermx](https://x.com/notgamermx)** or try **[InvariantGate](https://invariantgate.notgamermx.workers.dev)**.
+
+<br />
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:a9fef7,40:fe428e,100:141321&height=110&section=footer" alt="Footer" />
+</div>

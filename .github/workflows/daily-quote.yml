@@ -1,0 +1,75 @@
+name: Daily Dev Quote
+
+on:
+  schedule:
+    - cron: "30 18 * * *" # 00:00 IST every day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-quote:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update daily quote in README
+        run: |
+          python3 - << 'EOF'
+          import datetime, pathlib, re
+
+          quotes = [
+              ("Talk is cheap. Show me the code.", "Linus Torvalds"),
+              ("Simplicity is prerequisite for reliability.", "Edsger W. Dijkstra"),
+              ("Make it work, make it right, make it fast.", "Kent Beck"),
+              ("First, solve the problem. Then, write the code.", "John Johnson"),
+              ("Programs must be written for people to read, and only incidentally for machines to execute.", "Harold Abelson"),
+              ("Code is like humor. When you have to explain it, it's bad.", "Cory House"),
+              ("Premature optimization is the root of all evil.", "Donald Knuth"),
+              ("Any fool can write code that a computer can understand. Good programmers write code that humans can understand.", "Martin Fowler"),
+              ("Before software can be reusable it first has to be usable.", "Ralph Johnson"),
+              ("Fix the cause, not the symptom.", "Steve Maguire"),
+              ("The best error message is the one that never shows up.", "Thomas Fuchs"),
+              ("Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away.", "Antoine de Saint-Exupery"),
+              ("Controlling complexity is the essence of computer programming.", "Brian Kernighan"),
+              ("Debugging is twice as hard as writing the code in the first place.", "Brian Kernighan"),
+              ("Simplicity is about subtracting the obvious and adding the meaningful.", "John Maeda"),
+              ("Good software, like wine, takes time.", "Joel Spolsky"),
+              ("Deleted code is debugged code.", "Jeff Sickel"),
+              ("One of my most productive days was throwing away 1,000 lines of code.", "Ken Thompson"),
+              ("The most disastrous thing that you can ever learn is your first programming language.", "Alan Kay"),
+              ("The best way to predict the future is to invent it.", "Alan Kay"),
+              ("Move fast, build things that last.", "Unknown"),
+              ("Measuring programming progress by lines of code is like measuring aircraft building progress by weight.", "Bill Gates"),
+              ("Give someone a program, you frustrate them for a day; teach them how to program, you frustrate them for a lifetime.", "David Leinweber"),
+              ("Walking on water and developing software from a specification are easy if both are frozen.", "Edward V. Berard"),
+              ("If debugging is the process of removing bugs, then programming must be the process of putting them in.", "Edsger W. Dijkstra"),
+              ("Software is a great combination between artistry and engineering.", "Bill Gates"),
+              ("Clean code always looks like it was written by someone who cares.", "Robert C. Martin"),
+              ("Optimism is an occupational hazard of programming; feedback is the treatment.", "Kent Beck"),
+              ("The only way to go fast is to go well.", "Robert C. Martin"),
+              ("Build things that matter. Understand how they work. Share what you learn.", "Unknown"),
+          ]
+
+          ist_now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5, minutes=30)))
+          day = ist_now.timetuple().tm_yday
+          quote, author = quotes[day % len(quotes)]
+          block = f'<!-- DAILY-QUOTE:START -->\n> *"{quote}"*\n> — **{author}**\n<!-- DAILY-QUOTE:END -->'
+
+          p = pathlib.Path("README.md")
+          text = p.read_text(encoding="utf-8")
+          updated = re.sub(
+              r"<!-- DAILY-QUOTE:START -->.*?<!-- DAILY-QUOTE:END -->",
+              block,
+              text,
+              flags=re.S,
+          )
+          p.write_text(updated, encoding="utf-8")
+          EOF
+
+      - name: Commit updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git diff --quiet || (git add README.md && git commit -m "chore: update daily dev quote" && git push)
