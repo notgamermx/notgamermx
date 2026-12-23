@@ -66,8 +66,8 @@ CURRENTLY : Shipping OmniDev, InvariantGate & Rustymeter
 ### `04 // シグナル` · Signal
 
 <!-- DAILY-QUOTE:START -->
-> *"Optimism is an occupational hazard of programming; feedback is the treatment."*
-> — **Kent Beck**
+> *"The only way to go fast is to go well."*
+> — **Robert C. Martin**
 <!-- DAILY-QUOTE:END -->
 
 <br />
