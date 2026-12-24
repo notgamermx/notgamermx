@@ -66,8 +66,8 @@ CURRENTLY : Shipping OmniDev, InvariantGate & Rustymeter
 ### `04 // シグナル` · Signal
 
 <!-- DAILY-QUOTE:START -->
-> *"The only way to go fast is to go well."*
-> — **Robert C. Martin**
+> *"Build things that matter. Understand how they work. Share what you learn."*
+> — **Unknown**
 <!-- DAILY-QUOTE:END -->
 
 <br />
