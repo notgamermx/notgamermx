@@ -66,8 +66,8 @@ CURRENTLY : Shipping OmniDev, InvariantGate & Rustymeter
 ### `04 // シグナル` · Signal
 
 <!-- DAILY-QUOTE:START -->
-> *"Build things that matter. Understand how they work. Share what you learn."*
-> — **Unknown**
+> *"Talk is cheap. Show me the code."*
+> — **Linus Torvalds**
 <!-- DAILY-QUOTE:END -->
 
 <br />
